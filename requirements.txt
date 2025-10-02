@@ -1,0 +1,10 @@
+transformers>=4.30.0
+accelerate
+datasets
+trl>=0.5.0
+torch>=1.13
+safetensors
+huggingface_hub
+numpy
+pandas
+pytest
