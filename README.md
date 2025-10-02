@@ -15,7 +15,8 @@ pip install -r requirements.txt
 ```
 3. Run data prep:
 ```bash
-   python data_prep.py --out data/mbpp_train.jsonl
+   python data_prep.py --out_dir data
+
 ```
 4. Run training (example):
 ```bash
