@@ -1,5 +1,5 @@
 # GRPO LLM Code Assistant
-Fine-tune a small LLM with GRPO so it learns to generate correct Python
+Fine-tune a small GPT2 LLM with GRPO so it learns to generate correct Python
 functions for MBPP coding problems (unit-test based reward).
 ### Goals
 - Demonstrate GRPO on LLM fine-tuning.
