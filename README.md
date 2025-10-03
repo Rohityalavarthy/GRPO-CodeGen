@@ -34,3 +34,5 @@ mbpp_valid.jsonl
 **safe subprocess** with timeouts and limited I/O.
 - For larger models, enable LoRA/QLoRA options to reduce memory use.
 License: MIT
+
+feel free to reach out if you face any issues.
